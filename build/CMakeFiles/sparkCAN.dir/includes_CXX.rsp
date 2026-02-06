@@ -1,0 +1,1 @@
+-isystem C:/msys64/ucrt64/include/python3.12 -isystem "C:/Users/asher/ONEDRI~1/Desktop/pyBind11/venv/lib/python3.12/SITE-P~1/pybind11/include"
